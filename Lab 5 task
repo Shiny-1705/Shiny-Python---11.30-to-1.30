@@ -1,0 +1,165 @@
+
+
+### 1\. Math module
+
+* Display the value of PI.
+
+* Find the factorial of 7.
+
+* Find the square root of 225.
+
+* Find the power of 3 raised to 4.
+
+* Find the largest and smallest of two numbers.
+
+* Convert 8.7 into floor and ceiling values.
+
+* Find the LCM of 12 and 18.
+
+* Find the remainder when 25 is divided by 4.
+
+### 2\. Random module
+
+* Generate a random number.
+
+* Generate a random integer between 1 and 100.
+
+* Generate numbers from 10 to 50 with a step of 5.
+
+* Select a random name from a list of five students.
+
+* Create a simple dice simulator (1–6).
+
+* Generate a random OTP containing six digits.
+
+### 3\. Time module
+
+* Display the current date and time.
+
+* Display only the current year.
+
+* Display hours, minutes and seconds.
+
+* Display the current date in `DD-MM-YYYY` format.
+
+* Print `"Welcome"` and wait five seconds before printing `"Python"`.
+
+### 4\. PyWhatKit module
+
+* Search for Python tutorials on Google.
+
+* Play a Python tutorial on YouTube.
+
+* Display information about Python.
+
+* Send a WhatsApp message to your own test number.
+
+* Display WhatsApp message history.
+
+For WhatsApp tasks, use your own test number and obtain consent before messaging anyone.
+
+### 5\. Datetime module
+
+* Display the current date and time.
+
+* Display only the date.
+
+* Display the date in `DD-MM-YY` format.
+
+* Display the current time in `HH:MM:SS`.
+
+* Display the weekday number.
+
+* Display the current microsecond.
+
+### 6\. Calendar module
+
+* Display the calendar for 2027.
+
+* Display the calendar for December 2026.
+
+* Check whether 2028 is a leap year.
+
+* Display the name of the 5th month.
+
+* Find the number of days in February 2028.
+
+* Display the number of leap days between 2020 and 2030.
+
+### 7\. Webbrowser module
+
+* Open Google in the browser.
+
+* Open HackerRank in a new browser window.
+
+* Open GitHub in a new tab.
+
+### 8\. Pillow module
+
+* Open an image using Pillow.
+
+* Display the original image.
+
+* Rotate the image by 90 degrees.
+
+* Rotate the image by 180 degrees.
+
+* Save the rotated image with a new filename.
+
+### Mini-project challenges
+
+Task 1 – Random OTP Generator
+
+Generate a six-digit OTP using the `random` module.
+
+Task 2 – Digital Clock
+
+Display the current time using the `time` or `datetime` module.
+
+Task 3 – Student Birthday Calendar
+
+Display a student's birthday month calendar using `calendar`.
+
+_____________________________________________
+Try this too........
+_____________________________________________
+
+### Practical Assignment: Smart Student Event Management System
+
+Scenario:
+
+A college is organizing a one-day technical event called Tech Fest 2026. Develop a Python application to manage student registrations and event activities using the following modules.
+
+### Questions
+
+1\. Math Module
+
+* Calculate the total registration fee based on the number of events selected.
+
+* Find the square root of the total number of participants.
+
+* Find the maximum and minimum registration fees.
+
+* Calculate the power of a given number.
+
+* Find the remainder when participants are divided into teams.
+
+2\. Random Module 6\. Generate a random six-digit registration ID. 7\. Select a random event coordinator from a list of names. 8\. Select a random lucky winner from registered students. 9\. Simulate a dice roll for an event game.
+
+3\. Time Module 10\. Display the current system date and time. 11\. Display a welcome message, wait for three seconds, and display the next message. 12\. Display the current year, month, and time using `strftime()`.
+
+4\. PyWhatKit Module 13\. Search Google for Python technical event tutorials. 14\. Play a technical event video on YouTube. 15\. Display information about Python. 16\. Send a WhatsApp registration confirmation to the student's mobile number.
+
+5\. Datetime Module 17\. Display the current date and time. 18\. Display the registration date in DD-MM-YYYY format. 19\. Display the current weekday. 20\. Display the exact registration time.
+
+6\. Calendar Module 21\. Display the calendar for November 2026. 22\. Display the calendar for the event month entered by the user. 23\. Check whether the event year is a leap year. 24\. Display the event month's name. 25\. Find the number of days in the event month.
+
+7\. Webbrowser Module 26\. Open the college website. 27\. Open the event registration website. 28\. Open HackerRank in a new browser tab.
+
+8\. Pillow Module 29\. Open the Tech Fest event poster. 30\. Display the original poster. 31\. Rotate the poster by 90 degrees. 32\. Rotate the poster by 180 degrees. 33\. Save the rotated poster with a new filename.
+
+Final Challenge
+
+* Combine all eight modules into a single Student Event Management System.
+
+* Display the student's registration details, registration ID, fee, coordinator, event date, and confirmation message in a single final report.
