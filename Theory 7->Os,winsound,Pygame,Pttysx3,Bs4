@@ -1,0 +1,106 @@
+# Os
+# import os
+# files = os.listdir()
+# print(files)
+
+# # # Rename
+# os.rename("Python.txt", "ok.txt")
+# print("File renamed successfully")
+
+# # Remove
+# os.remove("ok.txt")
+# print("File deleted successfully")
+
+# #Loop
+# import os
+# if os.path.exists("ok.txt"):
+#     print("File exists")
+# else:
+#     print("File does not exist")
+
+
+#winsound
+import winsound
+# winsound.Beep(1000, 500)
+# winsound.MessageBeep()
+# winsound.MessageBeep(winsound.MB_OK)
+# winsound.MessageBeep(winsound.MB_ICONHAND)
+# winsound.MessageBeep(winsound.MB_ICONEXCLAMATION)
+# winsound.MessageBeep(winsound.MB_ICONQUESTION)
+# winsound.PlaySound("sound.wav", winsound.SND_FILENAME)
+
+# pyttsx3
+# import pyttsx3
+# engine = pyttsx3.init()
+# engine.say("Deepak is learning Java")
+# engine.runAndWait()
+# # Speed
+# import pyttsx3
+# engine = pyttsx3.init()
+# engine.setProperty('rate', 120)
+# engine.say("Raj is learning Java")
+# engine.runAndWait()
+# # Current time
+# import pyttsx3
+# import datetime
+# engine = pyttsx3.init()
+# now = datetime.datetime.now()
+# time = now.strftime("%I:%M %p")
+# engine.say("The current time is " + time)
+# engine.runAndWait()
+#
+# # plyer
+# from plyer import notification
+# notification.notify(
+#     title="Python Notification",
+#     message="Welcome to Python Programming",
+#     timeout=5
+# )
+
+# Pygame
+# import pygame
+# pygame.init()
+# screen = pygame.display.set_mode((500, 400))
+# pygame.display.set_caption("Python Game")
+# font = pygame.font.Font(None, 50)
+# text = font.render("Hello Students", True, (0, 0, 255))
+# running = True
+# while running:
+#     for event in pygame.event.get():
+#         if event.type == pygame.QUIT:
+#             running = False
+#     screen.fill((255, 255, 255))
+#     screen.blit(text, (100, 150))
+#     pygame.display.update()
+# pygame.quit()
+
+# Bs4
+# from bs4 import BeautifulSoup
+# html = """
+# <html>
+# <body>
+#     <h1>Welcome to Python</h1>
+#     <p>Python is easy to learn.</p>
+# </body>
+# </html>
+# """
+# soup = BeautifulSoup(html, "html.parser")
+# print(soup.h1.text)
+# print(soup.p.text)
+
+# Extract links using get()
+from bs4 import BeautifulSoup
+html = """
+<a href="https://www.python.org">Python Website</a>
+"""
+soup = BeautifulSoup(html, "html.parser")
+link = soup.find("a")
+print(link.text)
+print(link.get("href"))
+
+# Qrcode
+import qrcode
+website = "https://www.google.com"
+img = qrcode.make(website)
+img.save("google.png")
+print("Google QR Code Generated")
