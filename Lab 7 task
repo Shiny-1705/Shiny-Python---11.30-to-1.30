@@ -1,0 +1,144 @@
+### A. Line Plot
+
+* Create a line plot showing the marks of 5 students.
+
+* Display the monthly temperature from January to June using a line plot.
+
+* Create a line plot showing a student's marks in 5 different subjects.
+
+### B. Bar Plot
+
+* Create a bar chart comparing the marks of 5 students.
+
+* Display the sales of 4 products using a bar chart.
+
+* Create a bar chart showing the number of students in 5 different departments.
+
+### C. Scatter Plot
+
+7\. Create a scatter plot using the following data:
+
+```python
+x = [2, 4, 6, 8, 10]
+y = [10, 20, 30, 40, 50]
+```
+
+* Create a scatter plot showing the relationship between study hours and exam marks.
+
+* Create a scatter plot using red, blue or green colors.
+
+### D. Histogram
+
+* Create a histogram using the marks of 10 students.
+
+* Create a histogram showing the age distribution of 15 people.
+
+* Create a histogram with 5 bins using random student marks.
+
+### Part 2: SciPy
+
+### A. Scientific Constants
+
+13\. Write a Python program to display:
+
+* Speed of light
+
+* Gravitational constant
+
+* Value of Pi
+
+* Standard gravity
+
+### B. Statistical Operations
+
+14\. Find the mean of the following marks:
+
+```python
+marks = [50, 60, 70, 80, 90]
+```
+
+15\. Find the mode of the following numbers:
+
+```python
+numbers = [10, 20, 20, 30, 40, 20, 50]
+```
+
+16\. Find the mean and mode of 10 student marks.
+
+### C. Optimization
+
+17\. Find the minimum value of the function:
+
+f(x)=x^2+5x+6
+
+18\. Find the minimum value of:
+
+f(x)=x^2-4x+4
+
+19\. Use SciPy optimization to find the minimum point of:
+
+f(x)=x^2+6x+8
+
+### Part 3: Turtle Graphics
+
+Drawing practice
+
+### A. Basic Shapes
+
+* Draw a straight line of 150 pixels.
+
+* Draw a triangle using a loop.
+
+* Draw a square using a loop.
+
+* Draw a rectangle.
+
+* Draw a circle with radius 100.
+
+* Change the turtle shape to `turtle`, `arrow`, and `circle`.
+
+### B. Creative Drawings
+
+* Draw a spiral using four different colors.
+
+* Draw a hexagon using a loop.
+
+* Draw a pentagon using a loop.
+
+* Draw a star using Turtle.
+
+* Draw a colorful flower using circles.
+
+### Part 4: Mini Projects
+
+31\. Student Marks Visualization
+
+* Get 5 student names and marks from the user.
+
+* Display their marks using a bar chart.
+
+* Add a suitable title and axis labels.
+
+32\. Monthly Sales Analysis
+
+* Store sales details for 6 months.
+
+* Display the sales using a line plot.
+
+* Display the same data using a bar plot.
+
+33\. Creative Turtle Drawing
+
+* Draw a house using Turtle.
+
+* Include a square, triangle, door and windows.
+
+* Use different colors for each shape.
+
+34\. Student Performance Analysis
+
+* Store marks of 10 students.
+
+* Calculate mean and mode using SciPy.
+
+* Display marks using a histogram.
