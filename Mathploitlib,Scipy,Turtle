@@ -1,0 +1,107 @@
+# Mathploitlib
+# Line plot
+# import matplotlib.pyplot as plt
+# student=["Mathiraj","Deepak","Hari"]
+# marks=[50,60,40]
+# plt.plot(student,marks)
+# plt.title("Students mark")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# Bar plot
+# import matplotlib.pyplot as plt
+# student=["Mathiraj","Deepak","Hari","Badriga"]
+# marks=[50,60,40,80]
+# plt.bar(student,marks)
+# plt.title("Students mark")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# Scatter plot
+# import matplotlib.pyplot as plt
+# x = [5,7,8,7,6,9,5,6,7,8]
+# y = [99,86,87,88,100,86,103,87,94,78]
+# plt.scatter(x, y, color='red')
+# plt.title("Scatter Plot Example")
+# plt.show()
+
+# Histogram
+# import matplotlib.pyplot as plt
+# student=[50,20,10,30,40,60,40]
+# plt.hist(student,bins=5)
+# plt.title("Histogram")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# scipy
+# import scipy as s
+# print(s.__version__)
+
+# Scientific constant
+# from scipy import constants
+# print("Speed of light",constants.c)
+# print("Gravity:",constants.g)
+# print("Pi:",constants.pi)
+
+# statistical operation
+# from scipy import stats
+# marks=[52,60,40,60,20]
+# print("Mean:",stats.tmean(marks))
+# print("Mode:",stats.mode(marks))
+
+# Optimization
+# Minimum value of a mathematical function
+# from scipy import optimize
+# from scipy.optimize import minimize
+# def fun(x):
+#     return x**2+5*x+6
+# result=minimize(fun,0)
+# print("Minimum value:",result.fun)
+# print("Minimum point:",result.x)
+
+# Turtle
+# Straight line
+# import turtle
+# t=turtle.Turtle()
+# t.shape("turtle")
+# t.forward(100)
+# turtle.done()
+
+# Triangle
+# import turtle
+# t=turtle.Turtle()
+# for i in range(3):
+#     t.forward(100)
+#     t.left(120)
+# turtle.done()
+
+# Circle
+# import turtle
+# t=turtle.Turtle()
+# t.circle(80)
+# turtle.done()
+
+# Spiral
+# import turtle
+# t=turtle.Turtle()
+# color=["red","blue","green","orange"]
+# for i in range(36):
+#     t.color(color[i%4])
+#     t.forward(100)
+#     t.right(100)
+#     t.right(90)
+# turtle.done()
+
+# Shapes
+# turtle.shape("arrow")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("turtle")
+# turtle.forward(100)
+# turtle.done()
+# turtle.shape("circle")
+# turtle.forward(100)
+# turtle.done()
