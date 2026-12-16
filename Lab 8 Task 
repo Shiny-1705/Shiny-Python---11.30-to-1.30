@@ -1,0 +1,77 @@
+### Part 1: File Handling – Easy
+
+1\. Create a file named `welcome.txt` and write `"Welcome to Python Programming"` into it.
+
+2\. Create a file named `student.txt` and store the following details:
+
+* Student Name
+
+* Department
+
+* Age
+
+* Mark
+
+3\. Read and display the contents of `student.txt`.
+
+4\. Append a phone number to the existing `student.txt` file.
+
+5\. Check whether `student.txt` exists using the `os` module.
+
+6\. Delete a file named `old.txt` if it exists.
+
+7\. Read a file line by line using a `for` loop.
+
+8\. Create a file using `with open()` and write three lines of text.
+
+### Part 2: File Handling – Logic Questions
+
+9\. Count the total number of characters in a file.
+
+10\. Count the total number of words in a file.
+
+11\. Count the number of lines in a file.
+
+12\. Read a file and count how many times the letter `'a'` appears.
+
+13\. Create a file containing five student names and display each name separately.
+
+14\. Read a file and display only the lines containing the word `"Python"`.
+
+### Part 3: Exception Handling – Easy
+
+15\. Get an integer from the user. Handle `ValueError` if the user enters text.
+
+16\. Get two numbers and perform division. Handle `ZeroDivisionError`.
+
+17\. Add a number and a string. Handle `TypeError`.
+
+18\. Create a list of five elements and access the 10th index. Handle `IndexError`.
+
+19\. Create a dictionary containing Name and Course. Try accessing the Age key and handle `KeyError`.
+
+20\. Get the user's age. Raise a `ValueError` if the age is below 18.
+
+### Part 4: Exception Handling – Logic
+
+21\. Get two numbers from the user. Handle both `ValueError` and `ZeroDivisionError`.
+
+22\. Use `try`, `except` and `else` to check whether a number is positive or negative.
+
+23\. Ask the user to enter a number. If the number is negative, raise a `ValueError`.
+
+24\. Create a program that handles `FileNotFoundError` when opening a file.
+
+25\. Create a program using `try`, multiple `except` blocks and `else`.
+
+### Part 5: Scenario-Based Questions
+
+26\. Student Record: Create a file and store student details. Read and display the details.
+
+27\. Attendance Record: Append the names of three students to an attendance file and display all names.
+
+28\. Exam Result: Store student marks in a file. Read the marks and calculate the total.
+
+29\. Login System: Ask the user to enter an age. If the age is below 18, raise an exception saying `"Access Denied"`.
+
+30\. File Management: Check whether a file exists. If it exists, read its content; otherwise, display `"File Not Found"`.
